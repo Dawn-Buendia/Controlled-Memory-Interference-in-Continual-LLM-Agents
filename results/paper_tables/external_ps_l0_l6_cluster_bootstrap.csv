@@ -1,0 +1,19 @@
+dataset,system,stress_type,metric,estimate,ci_low,ci_high,num_bases,bootstrap_unit,replicates
+PERMA,BM25,valid_update,L6_minus_L0,-0.72,-0.84,-0.6,50,base_id,5000
+PERMA,Dense RAG,valid_update,L6_minus_L0,-0.04,-0.1,0.0,50,base_id,5000
+PERMA,Long Context,valid_update,L6_minus_L0,0.0,0.0,0.0,50,base_id,5000
+PERMA,BM25,stable_retention,L6_minus_L0,0.0,0.0,0.0,50,base_id,5000
+PERMA,Dense RAG,stable_retention,L6_minus_L0,0.0,0.0,0.0,50,base_id,5000
+PERMA,Long Context,stable_retention,L6_minus_L0,0.0,0.0,0.0,50,base_id,5000
+PERMA,BM25,valid_update_with_noise,L6_minus_L0,-0.52,-0.74,-0.3,50,base_id,5000
+PERMA,Dense RAG,valid_update_with_noise,L6_minus_L0,-0.08,-0.16,-0.02,50,base_id,5000
+PERMA,Long Context,valid_update_with_noise,L6_minus_L0,0.0,0.0,0.0,50,base_id,5000
+LongMemEval,BM25,valid_update,L6_minus_L0,-0.8260869565217391,-0.9347826086956522,-0.6956521739130435,46,base_id,5000
+LongMemEval,Dense RAG,valid_update,L6_minus_L0,-0.043478260869565216,-0.10869565217391304,0.0,46,base_id,5000
+LongMemEval,Long Context,valid_update,L6_minus_L0,0.0,-0.06521739130434782,0.06521739130434782,46,base_id,5000
+LongMemEval,BM25,stable_retention,L6_minus_L0,0.021739130434782608,0.0,0.06521739130434782,46,base_id,5000
+LongMemEval,Dense RAG,stable_retention,L6_minus_L0,-0.021739130434782608,-0.06521739130434782,0.0,46,base_id,5000
+LongMemEval,Long Context,stable_retention,L6_minus_L0,0.06521739130434782,0.0,0.15217391304347827,46,base_id,5000
+LongMemEval,BM25,valid_update_with_noise,L6_minus_L0,-0.717391304347826,-0.8913043478260869,-0.5217391304347826,46,base_id,5000
+LongMemEval,Dense RAG,valid_update_with_noise,L6_minus_L0,-0.043478260869565216,-0.10869565217391304,0.0,46,base_id,5000
+LongMemEval,Long Context,valid_update_with_noise,L6_minus_L0,0.0,0.0,0.0,46,base_id,5000

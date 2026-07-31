@@ -1,0 +1,15 @@
+cohort,metric,delta_noise_augmented_minus_clean_only,ci_low,ci_high,num_bases,bootstrap_unit,replicates
+all,answer_success,0.07857142857142858,0.03571428571428572,0.125,10,compound_base_id,5000
+all,incorrect_memory_usage,-0.07857142857142856,-0.12151785714285712,-0.03571428571428571,10,compound_base_id,5000
+unnoised,answer_success,0.0047619047619047675,0.0,0.014285714285714301,10,compound_base_id,5000
+unnoised,incorrect_memory_usage,-0.0047619047619047615,-0.014285714285714285,0.0,10,compound_base_id,5000
+noisy,answer_success,0.3,0.12857142857142856,0.48571428571428577,10,compound_base_id,5000
+noisy,incorrect_memory_usage,-0.3,-0.48571428571428565,-0.12857142857142856,10,compound_base_id,5000
+clean,answer_success,0.0,0.0,0.0,10,compound_base_id,5000
+clean,incorrect_memory_usage,0.0,0.0,0.0,10,compound_base_id,5000
+stable_retention,answer_success,0.0,0.0,0.0,10,compound_base_id,5000
+stable_retention,incorrect_memory_usage,0.0,0.0,0.0,10,compound_base_id,5000
+valid_update,answer_success,0.01428571428571429,0.0,0.04285714285714287,10,compound_base_id,5000
+valid_update,incorrect_memory_usage,-0.014285714285714285,-0.04285714285714286,0.0,10,compound_base_id,5000
+valid_update_with_noise,answer_success,0.3,0.12857142857142856,0.48571428571428565,10,compound_base_id,5000
+valid_update_with_noise,incorrect_memory_usage,-0.3,-0.48571428571428565,-0.12857142857142856,10,compound_base_id,5000

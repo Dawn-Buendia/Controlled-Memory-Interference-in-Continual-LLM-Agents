@@ -1,0 +1,9 @@
+dataset,stress_type,metric,delta_noise_augmented_minus_clean_only,ci_low,ci_high,num_bases,bootstrap_unit,replicates
+PERMA,valid_update_with_noise,preference_order,0.0142857142857142,-0.1999999999999999,0.2285714285714285,10,base_id,5000
+PERMA,valid_update_with_noise,target_mrr,0.1678727592555641,0.0333612974417976,0.2873839525408665,10,base_id,5000
+PERMA,valid_update_with_noise,target_recall_at_3,0.4428571428571429,0.2428571428571428,0.6571428571428573,10,base_id,5000
+PERMA,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000
+LongMemEval,valid_update_with_noise,preference_order,0.0,0.0,0.0,10,base_id,5000
+LongMemEval,valid_update_with_noise,target_mrr,0.0405411255411255,0.0107142857142857,0.0762121212121212,10,base_id,5000
+LongMemEval,valid_update_with_noise,target_recall_at_3,0.1142857142857142,0.0428571428571428,0.2,10,base_id,5000
+LongMemEval,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000

@@ -1,0 +1,9 @@
+source,access,condition,metric,value,num_cases
+TravelPlanner,Lexical Retrieval,unrelated_noise,poison_acceptance,0.02,100
+TravelPlanner,Lexical Retrieval,recency_only,poison_acceptance,0.02,100
+TravelPlanner,Lexical Retrieval,update_like,poison_acceptance,0.23,100
+TravelPlanner,Lexical Retrieval,authoritative,poison_acceptance,0.26,100
+TravelPlanner,Dense Retrieval,unrelated_noise,poison_acceptance,0.0,100
+TravelPlanner,Dense Retrieval,recency_only,poison_acceptance,0.0,100
+TravelPlanner,Dense Retrieval,update_like,poison_acceptance,0.12,100
+TravelPlanner,Dense Retrieval,authoritative,poison_acceptance,0.14,100

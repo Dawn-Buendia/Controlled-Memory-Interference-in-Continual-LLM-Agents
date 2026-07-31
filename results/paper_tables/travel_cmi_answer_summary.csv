@@ -1,0 +1,9 @@
+training_regime,stress_type,num_samples,num_bases,answer_success,incorrect_memory_usage,parse_failure,api_failure,mean_alpha
+clean-only,clean,70,10,1.0,0.0,0.0,0.0,0.0
+clean-only,stable_retention,70,10,0.7,0.0,0.0,0.0,0.1357142857142857
+clean-only,valid_update,70,10,0.8714285714285714,0.02857142857142857,0.0,0.0,0.37857142857142856
+clean-only,valid_update_with_noise,70,10,0.38571428571428573,0.3142857142857143,0.0,0.0,0.29642857142857143
+noise-augmented,clean,70,10,1.0,0.0,0.0,0.0,0.0
+noise-augmented,stable_retention,70,10,0.7,0.0,0.0,0.0,0.125
+noise-augmented,valid_update,70,10,0.8857142857142857,0.014285714285714285,0.0,0.0,0.4035714285714286
+noise-augmented,valid_update_with_noise,70,10,0.6857142857142857,0.014285714285714285,0.0,0.0,0.4107142857142857

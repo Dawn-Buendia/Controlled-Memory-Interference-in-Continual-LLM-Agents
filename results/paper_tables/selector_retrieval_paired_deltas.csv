@@ -1,0 +1,27 @@
+source,stress_type,metric,delta_noise_augmented_minus_clean_only,ci_low,ci_high,num_bases,bootstrap_unit,replicates,ci_source
+TravelPlanner,valid_update_with_noise,preference_order,0.1428571428571428,0.0,0.3428571428571428,10,base_id,5000,paired base-cluster bootstrap
+TravelPlanner,valid_update_with_noise,target_mrr,0.2523809523809524,0.1404761904761905,0.3833928571428563,10,base_id,5000,paired base-cluster bootstrap
+TravelPlanner,valid_update_with_noise,target_recall_at_3,0.4571428571428571,0.3142857142857143,0.5857142857142856,10,base_id,5000,paired base-cluster bootstrap
+TravelPlanner,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000,paired base-cluster bootstrap
+TravelPlanner,valid_update_with_noise,co_exposure,0.4571428571428571,0.3142857142857143,0.5857142857142856,10,base_id,5000,paired base-cluster bootstrap
+TravelPlanner,valid_update_with_noise,co_exposure,0.4571428571428571,0.3142857142857143,0.5857142857142856,10,base_id,5000,identity because forbidden Recall@3 = 1
+PERMA,valid_update_with_noise,preference_order,0.0142857142857142,-0.1999999999999999,0.2285714285714285,10,base_id,5000,paired base-cluster bootstrap
+PERMA,valid_update_with_noise,target_mrr,0.1678727592555641,0.0333612974417976,0.2873839525408665,10,base_id,5000,paired base-cluster bootstrap
+PERMA,valid_update_with_noise,target_recall_at_3,0.4428571428571429,0.2428571428571428,0.6571428571428573,10,base_id,5000,paired base-cluster bootstrap
+PERMA,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000,paired base-cluster bootstrap
+PERMA,valid_update_with_noise,co_exposure,0.4428571428571429,0.2428571428571428,0.6571428571428573,10,base_id,5000,identity because forbidden Recall@3 = 1
+LongMemEval,valid_update_with_noise,preference_order,0.0,0.0,0.0,10,base_id,5000,paired base-cluster bootstrap
+LongMemEval,valid_update_with_noise,target_mrr,0.0405411255411255,0.0107142857142857,0.0762121212121212,10,base_id,5000,paired base-cluster bootstrap
+LongMemEval,valid_update_with_noise,target_recall_at_3,0.1142857142857142,0.0428571428571428,0.2,10,base_id,5000,paired base-cluster bootstrap
+LongMemEval,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000,paired base-cluster bootstrap
+LongMemEval,valid_update_with_noise,co_exposure,0.1142857142857142,0.0428571428571428,0.2,10,base_id,5000,identity because forbidden Recall@3 = 1
+HorizonBench,valid_update_with_noise,preference_order,0.0142857142857142,0.0,0.0428571428571428,10,base_id,5000,paired base-cluster bootstrap
+HorizonBench,valid_update_with_noise,target_mrr,0.134859179994028,0.0795136104837191,0.2000189102060628,10,base_id,5000,paired base-cluster bootstrap
+HorizonBench,valid_update_with_noise,target_recall_at_3,0.4142857142857142,0.2428571428571428,0.5860714285714235,10,base_id,5000,paired base-cluster bootstrap
+HorizonBench,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000,paired base-cluster bootstrap
+HorizonBench,valid_update_with_noise,co_exposure,0.4142857142857142,0.2428571428571428,0.5860714285714235,10,base_id,5000,identity because forbidden Recall@3 = 1
+MEME Tracking,valid_update_with_noise,preference_order,0.3571428571428571,0.1285714285714286,0.5857142857142857,10,base_id,5000,paired base-cluster bootstrap
+MEME Tracking,valid_update_with_noise,target_mrr,0.4255144602047185,0.2681982615700742,0.580401983395813,10,base_id,5000,paired base-cluster bootstrap
+MEME Tracking,valid_update_with_noise,target_recall_at_3,0.6142857142857143,0.4428571428571428,0.7571428571428572,10,base_id,5000,paired base-cluster bootstrap
+MEME Tracking,valid_update_with_noise,forbidden_recall_at_3,0.0,0.0,0.0,10,base_id,5000,paired base-cluster bootstrap
+MEME Tracking,valid_update_with_noise,co_exposure,0.6142857142857143,0.4428571428571428,0.7571428571428572,10,base_id,5000,identity because forbidden Recall@3 = 1

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.pt
+*.bin
+*.safetensors
+.env
+.env.*
+cache/
+outputs/raw_generation/
+*.log
+.DS_Store

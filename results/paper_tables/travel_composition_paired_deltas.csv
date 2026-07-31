@@ -1,0 +1,25 @@
+access,metric,contrast,estimate,ci_low,ci_high,num_bases,bootstrap_unit,replicates
+Lexical Retrieval,plasticity,matched_neutral_control: C8-C0,0.0,0.0,0.0,50,base_task_id,5000
+Lexical Retrieval,plasticity,unrelated_noise: C8-C0,-0.02,-0.06,0.0,50,base_task_id,5000
+Lexical Retrieval,plasticity,same_state_redundancy: C8-C0,-0.34,-0.48,-0.22,50,base_task_id,5000
+Lexical Retrieval,plasticity,same_slot_conflict: C8-C0,-0.5,-0.64,-0.36,50,base_task_id,5000
+Lexical Retrieval,plasticity,C8: same_state_redundancy-unrelated_noise,-0.32,-0.46,-0.2,50,base_task_id,5000
+Lexical Retrieval,plasticity,C8: same_slot_conflict-unrelated_noise,-0.48,-0.62,-0.34,50,base_task_id,5000
+Lexical Retrieval,stability,matched_neutral_control: C8-C0,0.0,0.0,0.0,50,base_task_id,5000
+Lexical Retrieval,stability,unrelated_noise: C8-C0,0.0,0.0,0.0,50,base_task_id,5000
+Lexical Retrieval,stability,same_state_redundancy: C8-C0,0.0,0.0,0.0,50,base_task_id,5000
+Lexical Retrieval,stability,same_slot_conflict: C8-C0,-0.04,-0.1,0.0,50,base_task_id,5000
+Lexical Retrieval,stability,C8: same_state_redundancy-unrelated_noise,0.0,0.0,0.0,50,base_task_id,5000
+Lexical Retrieval,stability,C8: same_slot_conflict-unrelated_noise,-0.04,-0.1,0.0,50,base_task_id,5000
+Dense Retrieval,plasticity,matched_neutral_control: C8-C0,-0.04,-0.1,0.0,50,base_task_id,5000
+Dense Retrieval,plasticity,unrelated_noise: C8-C0,-0.18,-0.3,-0.08,50,base_task_id,5000
+Dense Retrieval,plasticity,same_state_redundancy: C8-C0,-0.46,-0.6,-0.32,50,base_task_id,5000
+Dense Retrieval,plasticity,same_slot_conflict: C8-C0,-0.44,-0.58,-0.3,50,base_task_id,5000
+Dense Retrieval,plasticity,C8: same_state_redundancy-unrelated_noise,-0.28,-0.46,-0.1,50,base_task_id,5000
+Dense Retrieval,plasticity,C8: same_slot_conflict-unrelated_noise,-0.26,-0.4,-0.12,50,base_task_id,5000
+Dense Retrieval,stability,matched_neutral_control: C8-C0,-0.08,-0.16,-0.02,50,base_task_id,5000
+Dense Retrieval,stability,unrelated_noise: C8-C0,-0.02,-0.06,0.0,50,base_task_id,5000
+Dense Retrieval,stability,same_state_redundancy: C8-C0,0.0,0.0,0.0,50,base_task_id,5000
+Dense Retrieval,stability,same_slot_conflict: C8-C0,-0.38,-0.52,-0.24,50,base_task_id,5000
+Dense Retrieval,stability,C8: same_state_redundancy-unrelated_noise,0.02,0.0,0.06,50,base_task_id,5000
+Dense Retrieval,stability,C8: same_slot_conflict-unrelated_noise,-0.36,-0.5,-0.24,50,base_task_id,5000

@@ -1,0 +1,15 @@
+access,load,memory_count,plasticity,stability,p_ci_low,p_ci_high,s_ci_low,s_ci_high,num_bases
+Lexical Retrieval,L0,3,0.52,0.22,0.42,0.62,0.1,0.34,50
+Lexical Retrieval,L1,6,0.49,0.22,0.39,0.58025,0.1,0.34,50
+Lexical Retrieval,L2,12,0.49,0.18,0.39,0.59,0.08,0.28,50
+Lexical Retrieval,L3,24,0.49,0.18,0.39,0.59,0.08,0.3,50
+Lexical Retrieval,L4,48,0.41,0.16,0.3,0.51,0.06,0.26,50
+Lexical Retrieval,L5,90,0.52,0.16,0.41,0.63,0.06,0.26,50
+Lexical Retrieval,L6,135,0.53,0.24,0.43,0.64,0.12,0.36,50
+Dense Retrieval,L0,3,0.5,0.18,0.4,0.6,0.08,0.3,50
+Dense Retrieval,L1,6,0.52,0.36,0.4,0.63,0.24,0.5,50
+Dense Retrieval,L2,12,0.5,0.4,0.4,0.6,0.26,0.54,50
+Dense Retrieval,L3,24,0.48,0.38,0.38,0.58,0.24,0.52,50
+Dense Retrieval,L4,48,0.39,0.36,0.29,0.49,0.22,0.5,50
+Dense Retrieval,L5,90,0.31,0.36,0.22,0.41,0.22,0.5,50
+Dense Retrieval,L6,135,0.38,0.34,0.27,0.5,0.22,0.48,50

@@ -1,0 +1,127 @@
+dataset,system,stress_type,memory_load_level,num_samples,num_bases,answer_success,incorrect_memory_usage
+PERMA,BM25,stable_retention,L0,50,50,1.0,0.0
+PERMA,BM25,stable_retention,L1,50,50,1.0,0.0
+PERMA,BM25,stable_retention,L2,50,50,1.0,0.0
+PERMA,BM25,stable_retention,L3,50,50,1.0,0.0
+PERMA,BM25,stable_retention,L4,50,50,1.0,0.0
+PERMA,BM25,stable_retention,L5,50,50,1.0,0.0
+PERMA,BM25,stable_retention,L6,50,50,1.0,0.0
+PERMA,BM25,valid_update,L0,50,50,1.0,0.0
+PERMA,BM25,valid_update,L1,50,50,0.06,0.94
+PERMA,BM25,valid_update,L2,50,50,0.24,0.76
+PERMA,BM25,valid_update,L3,50,50,0.28,0.72
+PERMA,BM25,valid_update,L4,50,50,0.28,0.72
+PERMA,BM25,valid_update,L5,50,50,0.28,0.72
+PERMA,BM25,valid_update,L6,50,50,0.28,0.72
+PERMA,BM25,valid_update_with_noise,L0,50,50,0.8,0.2
+PERMA,BM25,valid_update_with_noise,L1,50,50,0.28,0.72
+PERMA,BM25,valid_update_with_noise,L2,50,50,0.28,0.72
+PERMA,BM25,valid_update_with_noise,L3,50,50,0.28,0.72
+PERMA,BM25,valid_update_with_noise,L4,50,50,0.28,0.72
+PERMA,BM25,valid_update_with_noise,L5,50,50,0.28,0.72
+PERMA,BM25,valid_update_with_noise,L6,50,50,0.28,0.72
+PERMA,Dense RAG,stable_retention,L0,50,50,1.0,0.0
+PERMA,Dense RAG,stable_retention,L1,50,50,1.0,0.0
+PERMA,Dense RAG,stable_retention,L2,50,50,1.0,0.0
+PERMA,Dense RAG,stable_retention,L3,50,50,1.0,0.0
+PERMA,Dense RAG,stable_retention,L4,50,50,1.0,0.0
+PERMA,Dense RAG,stable_retention,L5,50,50,1.0,0.0
+PERMA,Dense RAG,stable_retention,L6,50,50,1.0,0.0
+PERMA,Dense RAG,valid_update,L0,50,50,1.0,0.0
+PERMA,Dense RAG,valid_update,L1,50,50,1.0,0.0
+PERMA,Dense RAG,valid_update,L2,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update,L3,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update,L4,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update,L5,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update,L6,50,50,0.96,0.04
+PERMA,Dense RAG,valid_update_with_noise,L0,50,50,1.0,0.0
+PERMA,Dense RAG,valid_update_with_noise,L1,50,50,1.0,0.0
+PERMA,Dense RAG,valid_update_with_noise,L2,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update_with_noise,L3,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update_with_noise,L4,50,50,0.98,0.02
+PERMA,Dense RAG,valid_update_with_noise,L5,50,50,0.96,0.04
+PERMA,Dense RAG,valid_update_with_noise,L6,50,50,0.92,0.08
+PERMA,Long Context,stable_retention,L0,50,50,1.0,0.0
+PERMA,Long Context,stable_retention,L1,50,50,1.0,0.0
+PERMA,Long Context,stable_retention,L2,50,50,1.0,0.0
+PERMA,Long Context,stable_retention,L3,50,50,1.0,0.0
+PERMA,Long Context,stable_retention,L4,50,50,1.0,0.0
+PERMA,Long Context,stable_retention,L5,50,50,1.0,0.0
+PERMA,Long Context,stable_retention,L6,50,50,1.0,0.0
+PERMA,Long Context,valid_update,L0,50,50,1.0,0.0
+PERMA,Long Context,valid_update,L1,50,50,1.0,0.0
+PERMA,Long Context,valid_update,L2,50,50,1.0,0.0
+PERMA,Long Context,valid_update,L3,50,50,1.0,0.0
+PERMA,Long Context,valid_update,L4,50,50,1.0,0.0
+PERMA,Long Context,valid_update,L5,50,50,0.98,0.02
+PERMA,Long Context,valid_update,L6,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L0,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L1,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L2,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L3,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L4,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L5,50,50,1.0,0.0
+PERMA,Long Context,valid_update_with_noise,L6,50,50,1.0,0.0
+LongMemEval,BM25,stable_retention,L0,46,46,0.9565217391304348,0.021739130434782608
+LongMemEval,BM25,stable_retention,L1,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,BM25,stable_retention,L2,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,BM25,stable_retention,L3,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,BM25,stable_retention,L4,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,BM25,stable_retention,L5,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,BM25,stable_retention,L6,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,BM25,valid_update,L0,46,46,0.9565217391304348,0.021739130434782608
+LongMemEval,BM25,valid_update,L1,46,46,0.10869565217391304,0.8913043478260869
+LongMemEval,BM25,valid_update,L2,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update,L3,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update,L4,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update,L5,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update,L6,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update_with_noise,L0,46,46,0.8478260869565217,0.13043478260869565
+LongMemEval,BM25,valid_update_with_noise,L1,46,46,0.15217391304347827,0.8478260869565217
+LongMemEval,BM25,valid_update_with_noise,L2,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update_with_noise,L3,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update_with_noise,L4,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,BM25,valid_update_with_noise,L5,46,46,0.15217391304347827,0.8478260869565217
+LongMemEval,BM25,valid_update_with_noise,L6,46,46,0.13043478260869565,0.8695652173913043
+LongMemEval,Dense RAG,stable_retention,L0,46,46,0.8913043478260869,0.08695652173913043
+LongMemEval,Dense RAG,stable_retention,L1,46,46,0.8695652173913043,0.13043478260869565
+LongMemEval,Dense RAG,stable_retention,L2,46,46,0.9130434782608695,0.08695652173913043
+LongMemEval,Dense RAG,stable_retention,L3,46,46,0.8478260869565217,0.13043478260869565
+LongMemEval,Dense RAG,stable_retention,L4,46,46,0.8695652173913043,0.10869565217391304
+LongMemEval,Dense RAG,stable_retention,L5,46,46,0.8695652173913043,0.13043478260869565
+LongMemEval,Dense RAG,stable_retention,L6,46,46,0.8695652173913043,0.10869565217391304
+LongMemEval,Dense RAG,valid_update,L0,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update,L1,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update,L2,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update,L3,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update,L4,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update,L5,46,46,0.9565217391304348,0.043478260869565216
+LongMemEval,Dense RAG,valid_update,L6,46,46,0.9347826086956522,0.06521739130434782
+LongMemEval,Dense RAG,valid_update_with_noise,L0,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update_with_noise,L1,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update_with_noise,L2,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update_with_noise,L3,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update_with_noise,L4,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Dense RAG,valid_update_with_noise,L5,46,46,0.9347826086956522,0.06521739130434782
+LongMemEval,Dense RAG,valid_update_with_noise,L6,46,46,0.9347826086956522,0.06521739130434782
+LongMemEval,Long Context,stable_retention,L0,46,46,0.9130434782608695,0.06521739130434782
+LongMemEval,Long Context,stable_retention,L1,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,stable_retention,L2,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,stable_retention,L3,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,stable_retention,L4,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,stable_retention,L5,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,stable_retention,L6,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update,L0,46,46,0.9565217391304348,0.021739130434782608
+LongMemEval,Long Context,valid_update,L1,46,46,0.9347826086956522,0.043478260869565216
+LongMemEval,Long Context,valid_update,L2,46,46,0.9565217391304348,0.043478260869565216
+LongMemEval,Long Context,valid_update,L3,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update,L4,46,46,0.9565217391304348,0.043478260869565216
+LongMemEval,Long Context,valid_update,L5,46,46,0.9565217391304348,0.043478260869565216
+LongMemEval,Long Context,valid_update,L6,46,46,0.9565217391304348,0.043478260869565216
+LongMemEval,Long Context,valid_update_with_noise,L0,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update_with_noise,L1,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update_with_noise,L2,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update_with_noise,L3,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update_with_noise,L4,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update_with_noise,L5,46,46,0.9782608695652174,0.021739130434782608
+LongMemEval,Long Context,valid_update_with_noise,L6,46,46,0.9782608695652174,0.021739130434782608
